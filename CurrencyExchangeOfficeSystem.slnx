@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Database/">
+    <File Path="database.sql" />
+  </Folder>
+  <Folder Name="/Documentation/" />
+  <Project Path="CurrencyExchangeClient/CurrencyExchangeClient.csproj" Id="94dad657-e0ad-4d66-8d08-b513f25636f9">
+    <BuildDependency Project="CurrencyExchangeService/CurrencyExchangeService.csproj" />
+  </Project>
+  <Project Path="CurrencyExchangeService/CurrencyExchangeService.csproj" Id="8512a69f-c7ed-4fe4-b378-d7b60ca40a75" />
+</Solution>

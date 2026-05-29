@@ -1,0 +1,49 @@
+﻿<Window x:Class="CurrencyExchangeClient.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Currency Exchange Office" Height="500" Width="700">
+
+    <Grid Margin="20">
+        <StackPanel>
+            <TextBlock Text="Currency Exchange Office System"
+                       FontSize="24"
+                       FontWeight="Bold"
+                       Margin="0,0,0,20"/>
+
+            <TextBlock Text="Register User"/>
+            <StackPanel Orientation="Horizontal" Margin="0,5,0,15">
+                <TextBox x:Name="UsernameBox" Width="150" Margin="0,0,10,0"/>
+                <PasswordBox x:Name="PasswordBox" Width="150" Margin="0,0,10,0"/>
+                <Button Content="Register" Width="100" Click="RegisterButton_Click"/>
+            </StackPanel>
+
+            <TextBlock Text="Check Current Exchange Rate"/>
+            <StackPanel Orientation="Horizontal" Margin="0,5,0,15">
+                <TextBox x:Name="RateCurrencyBox" Width="150" Text="USD" Margin="0,0,10,0"/>
+                <Button Content="Get Rate" Width="100" Click="GetRateButton_Click"/>
+            </StackPanel>
+
+            <TextBlock Text="Convert Currency"/>
+            <StackPanel Orientation="Horizontal" Margin="0,5,0,15">
+                <TextBox x:Name="FromCurrencyBox" Width="100" Text="USD" Margin="0,0,10,0"/>
+                <TextBox x:Name="ToCurrencyBox" Width="100" Text="EUR" Margin="0,0,10,0"/>
+                <TextBox x:Name="AmountBox" Width="100" Text="100" Margin="0,0,10,0"/>
+                <Button Content="Convert" Width="100" Click="ConvertButton_Click"/>
+            </StackPanel>
+
+            <TextBlock Text="Add Balance"/>
+            <StackPanel Orientation="Horizontal" Margin="0,5,0,15">
+                <TextBox x:Name="UserIdBox" Width="100" Text="1" Margin="0,0,10,0"/>
+                <TextBox x:Name="BalanceCurrencyBox" Width="100" Text="USD" Margin="0,0,10,0"/>
+                <TextBox x:Name="BalanceAmountBox" Width="100" Text="500" Margin="0,0,10,0"/>
+                <Button Content="Add Balance" Width="120" Click="AddBalanceButton_Click"/>
+            </StackPanel>
+
+            <TextBlock Text="Result"/>
+            <TextBox x:Name="ResultBox"
+                     Height="120"
+                     TextWrapping="Wrap"
+                     IsReadOnly="True"/>
+        </StackPanel>
+    </Grid>
+</Window>
